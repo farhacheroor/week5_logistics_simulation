@@ -1,0 +1,9 @@
+scenario,policy,total_demand,fulfilled_units,stockout_units,stockout_days,total_orders,average_inventory,holding_cost,ordering_cost,stockout_cost,total_cost,service_level
+Combined Disruption,Existing Policy,4510.0,3772.12,737.88,17.99,8.64,175.01,31501.32,4320.0,14757.6,50578.92,83.65
+Combined Disruption,Improved Policy,4510.0,4415.21,94.79,3.15,17.89,216.21,38917.4,8945.0,1895.8,49758.2,97.9
+High Demand,Existing Policy,4510.0,4490.98,19.02,0.83,10.23,266.5,47970.46,5115.0,380.4,53465.86,99.58
+High Demand,Improved Policy,4510.0,4503.11,6.89,0.28,11.11,279.74,50352.96,5555.0,137.8,56045.76,99.85
+Normal Operations,Existing Policy,3610.46,3609.37,1.09,0.06,8.26,292.91,52723.88,4130.0,21.8,56875.68,99.97
+Normal Operations,Improved Policy,3610.46,3609.37,1.09,0.06,8.26,292.91,52723.88,4130.0,21.8,56875.68,99.97
+Supplier Delays,Existing Policy,3610.46,3302.03,308.43,9.96,7.75,201.36,36245.3,3875.0,6168.6,46288.9,91.47
+Supplier Delays,Improved Policy,3610.46,3565.56,44.9,1.74,11.87,240.41,43273.5,5935.0,898.0,50106.5,98.76

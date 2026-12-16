@@ -1,0 +1,5 @@
+scenario,total_demand,fulfilled_demand,stockout_units,stockout_days,total_orders,average_inventory,holding_cost,ordering_cost,stockout_cost,total_cost,service_level
+Combined Desruption,4483.72,3777.69,706.03,17.31,8.71,177.21,31898.62,4355.0,14120.6,50374.22,84.27
+High Demand,4489.98,4463.69,26.29,1.14,10.19,263.98,47515.6,5095.0,525.8,53136.4,99.42
+Normal Operations,3593.29,3591.52,1.77,0.17,8.14,293.99,52918.32,4070.0,35.4,57023.72,99.95
+Supplier Delays,3596.25,3276.9,319.35,10.2,7.65,202.57,36461.84,3825.0,6387.0,46673.84,91.12
